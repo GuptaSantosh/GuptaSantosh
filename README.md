@@ -1,6 +1,6 @@
 # Santosh Gupta
 
-**17 years in financial technology. Now building AI tools for Indian professionals.**
+**18 years in financial technology. Now building AI tools for Indian professionals.**
 
 IIM Indore MBA. I've spent my career deep inside fintech infrastructure — regulatory reporting, compliance tech, capital markets data. I spend my builder hours asking what AI can actually do for the Indian professional who's drowning in Form 16s and portfolio alerts.
 
@@ -54,7 +54,7 @@ Secrets    .env on droplet only — never in repo
 - **Domain:** Capital markets infrastructure, regulatory reporting, compliance tech
 - **Region:** India/APAC · EU (MiFID) · US (SEC/CFTC) · SG (MAS)
 - **Role type:** Product + technical hybrid — I write the specs and read the code
-- **Education:** IIM Indore MBA — finance + strategy, not pure tech background. The AI I build has to survive product-market fit tests, not just compile.
+- **Education:** IIM Indore MBA — finance + strategy, Computer Science & Engg. - MNNIT Allahabad (MNREC) . The AI I build has to survive product-market fit tests, not just compile.
 
 ---
 
